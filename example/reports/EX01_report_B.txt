@@ -1,0 +1,23 @@
+EX01 · Report B · Urban bike commuters (fictional)
+============================================================
+
+JOBS
+J1. Reduce the cost of commuting
+    - Save on fuel and parking
+
+PROBLEMS
+P1. Bicycle security concerns
+    - Fear of theft
+    - Insurance does not cover bikes
+
+P2. Lack of cycling infrastructure
+    - Fragmented bike lanes
+    - Unsafe junctions
+
+P3. Workplace not bike friendly
+    - No showers
+    - No bike parking in the building
+
+P4. Maintenance costs
+    - Frequent punctures
+    - Expensive repairs

@@ -1,0 +1,1 @@
+Attached are the files of segment {SEG}: the reference, Report A, Report B and two CSV grids to fill in. Follow exactly the instructions in INSTRUCTIONS_RATER.md, also attached. Complete tasks 1 and 2 and return both grids complete, each in a separate CSV code block, with the same rows and columns you received. Do not add any text other than the two grids.

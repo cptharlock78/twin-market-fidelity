@@ -1,0 +1,3 @@
+segment,direction,report,code,proposal_1_cluster,proposal_1_grade,proposal_2_cluster,proposal_2_grade,arbiter_grade,arbiter_cluster,reason_in_words
+EX01,ref,B,P1,P1,coherent,P1,weak,,,
+EX03,ref,B,P3,-,absent,P2,coherent,,,

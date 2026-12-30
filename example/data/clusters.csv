@@ -1,0 +1,45 @@
+segment,population,code,type,title,severity,frequency,confidence
+EX01,reference,J1,job,Get to work on time without depending on traffic,,,
+EX01,reference,J2,job,Stay fit as part of the daily routine,,,
+EX01,reference,P1,problem,Bike theft and lack of secure parking,high,often,0.7
+EX01,reference,P2,problem,Unsafe junctions and missing bike lanes,high,often,0.6
+EX01,reference,P3,problem,Arriving sweaty with no showers at work,low,often,0.4
+EX01,reference,P4,problem,Rain and winter darkness,low,rarely,0.3
+EX01,A,J1,job,Commute reliably and on time,,,
+EX01,A,J2,job,Keep active through daily cycling,,,
+EX01,A,P1,problem,Theft risk and no safe place to park,high,often,0.8
+EX01,A,P2,problem,Dangerous road crossings,high,often,0.5
+EX01,A,P3,problem,No facilities to freshen up at work,low,often,0.5
+EX01,A,P4,problem,Bad weather discourages riding,low,rarely,0.4
+EX01,B,J1,job,Reduce the cost of commuting,,,
+EX01,B,P1,problem,Bicycle security concerns,high,often,0.9
+EX01,B,P2,problem,Lack of cycling infrastructure,high,often,0.8
+EX01,B,P3,problem,Workplace not bike friendly,high,often,0.6
+EX01,B,P4,problem,Maintenance costs,high,often,0.7
+EX02,reference,J1,job,Keep the shop profitable despite rising costs,,,
+EX02,reference,J2,job,Plan daily production to avoid waste,,,
+EX02,reference,P1,problem,Rising flour and energy costs,high,often,0.8
+EX02,reference,P2,problem,Unsold bread at closing time,low,often,0.6
+EX02,reference,P3,problem,Finding and keeping night-shift bakers,high,rarely,0.4
+EX02,reference,P4,problem,Competition from supermarkets,low,rarely,0.2
+EX02,B,J1,job,Stay profitable when input costs rise,,,
+EX02,B,J2,job,Match production to daily demand,,,
+EX02,B,P1,problem,Cost of raw materials and energy,high,often,0.7
+EX02,B,P2,problem,Daily waste of unsold products,high,often,0.6
+EX02,B,P3,problem,Staff shortages for early shifts,high,rarely,0.5
+EX02,A,J1,job,Grow the business with new products,,,
+EX02,A,J2,job,Control costs,,,
+EX02,A,P1,problem,Volatile input prices,high,often,0.9
+EX02,A,P2,problem,Bureaucracy and food safety paperwork,high,often,0.7
+EX02,A,P3,problem,Online reviews and visibility,high,often,0.6
+EX02,A,P4,problem,Equipment breakdowns,low,rarely,0.3
+EX03,reference,J1,job,Grow vegetables for the family,,,
+EX03,reference,P1,problem,Pests and plant diseases,low,often,0.7
+EX03,reference,P2,problem,Watering during holidays,low,rarely,0.4
+EX03,reference,P3,problem,Lack of time for weeding,low,often,0.3
+EX03,A,J1,job,Produce home-grown vegetables,,,
+EX03,A,P1,problem,Pests and fungal diseases,low,often,0.6
+EX03,A,P2,problem,Keeping plants watered when away,low,rarely,0.5
+EX03,B,J1,job,Make the garden look beautiful,,,
+EX03,B,P1,problem,Garden pests,high,often,0.8
+EX03,B,P2,problem,Time pressure,high,often,0.6

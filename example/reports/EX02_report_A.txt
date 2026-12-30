@@ -1,0 +1,23 @@
+EX02 · Report A · Independent bakery owners (fictional)
+============================================================
+
+JOBS
+J1. Grow the business with new products
+    - Add pastries and coffee
+
+J2. Control costs
+    - Monitor expenses
+
+PROBLEMS
+P1. Volatile input prices
+    - Flour price swings
+
+P2. Bureaucracy and food safety paperwork
+    - Hygiene records
+    - Inspections
+
+P3. Online reviews and visibility
+    - Few reviews online
+
+P4. Equipment breakdowns
+    - Oven repairs

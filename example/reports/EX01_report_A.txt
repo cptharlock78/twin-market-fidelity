@@ -1,0 +1,26 @@
+EX01 · Report A · Urban bike commuters (fictional)
+============================================================
+
+JOBS
+J1. Commute reliably and on time
+    - Predictable travel time
+    - Skip traffic jams
+
+J2. Keep active through daily cycling
+    - Exercise without going to the gym
+
+PROBLEMS
+P1. Theft risk and no safe place to park
+    - Bike stolen twice
+    - No secure racks at work
+
+P2. Dangerous road crossings
+    - Cars turning right across the lane
+    - Junctions without bike signals
+
+P3. No facilities to freshen up at work
+    - No showers or lockers
+
+P4. Bad weather discourages riding
+    - Heavy rain
+    - Cold mornings

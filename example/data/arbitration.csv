@@ -1,0 +1,3 @@
+segment,direction,report,code,arbiter_grade,arbiter_cluster
+EX01,ref,B,P1,coherent,P1
+EX03,ref,B,P3,weak,P2

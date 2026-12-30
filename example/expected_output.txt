@@ -1,0 +1,27 @@
+Agreement before arbitration
+  recovered by twins         n= 32  same grade    62%  same score    81%  weighted kappa 0.76  alpha 0.80
+  confirmed by real people   n= 28  same grade    64%  same score    86%  weighted kappa 0.81  alpha 0.84
+  2 judgments arbitrated (median of three grades)
+
+== real  (mean across 3 segments, mean of raters)
+  problems  recovered  strict/central/tolerant:    76%    78%    81%
+            confirmed  strict/central/tolerant:   100%   100%   100%
+  jobs      recovered  strict/central/tolerant:   100%   100%   100%
+            confirmed  strict/central/tolerant:   100%   100%   100%
+  critical  coverage   100%  recovered as critical (high conf / any)    75%   100%
+            weighted coverage strict / tolerant    75%    75%
+            permutation baseline    64%  p = 0.3333  (2 segments)
+  rater r1: critical labels P/R/F1 0.67/0.67/0.67   severity kappa on 9 matched problems 0.78
+  rater r2: critical labels P/R/F1 0.67/0.67/0.67   severity kappa on 9 matched problems 0.78
+
+== synthetic  (mean across 3 segments, mean of raters)
+  problems  recovered  strict/central/tolerant:    40%    50%    60%
+            confirmed  strict/central/tolerant:    54%    62%    71%
+  jobs      recovered  strict/central/tolerant:     8%    29%    50%
+            confirmed  strict/central/tolerant:     8%    29%    50%
+  critical  coverage   100%  recovered as critical (high conf / any)   100%   100%
+            weighted coverage strict / tolerant    42%    42%
+            permutation baseline    41%  p = 0.7500  (2 segments)
+  rater r1: critical labels P/R/F1 0.33/1.00/0.50   severity kappa on 6 matched problems 0.00
+  rater r2: critical labels P/R/F1 0.33/1.00/0.50   severity kappa on 7 matched problems 0.00
+

@@ -1,0 +1,7 @@
+segment,report,condition
+EX01,A,real
+EX01,B,synthetic
+EX02,A,synthetic
+EX02,B,real
+EX03,A,real
+EX03,B,synthetic

@@ -1,0 +1,20 @@
+EX02 · Report B · Independent bakery owners (fictional)
+============================================================
+
+JOBS
+J1. Stay profitable when input costs rise
+    - Keep margins
+
+J2. Match production to daily demand
+    - Reduce leftovers
+
+PROBLEMS
+P1. Cost of raw materials and energy
+    - Flour costs
+    - Gas and electricity bills
+
+P2. Daily waste of unsold products
+    - Bread left at closing
+
+P3. Staff shortages for early shifts
+    - Hard to hire bakers
