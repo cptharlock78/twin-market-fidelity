@@ -28,7 +28,6 @@ def main():
     ap.add_argument("folder")
     ap.add_argument("--select", nargs=2, metavar=("R1", "R2"))
     ap.add_argument("--arbitrate", nargs=2, metavar=("R1", "R2"))
-    ap.add_argument("--tau", type=float, default=DEFAULT_TAU)
     a = ap.parse_args()
     st = load_study(a.folder)
 
@@ -58,7 +57,7 @@ def main():
         print(f"  {len(rows)} judgments arbitrated (median of three grades)\n")
 
     for cond in st.conditions():
-        s, _ = study_summary(st, cond, tau=a.tau)
+        s, _ = study_summary(st, cond, tau=DEFAULT_TAU)
         print(f"== {cond}  (mean across {len(st.segments)} segments, mean of raters)")
         print("  problems  recovered  strict/central/tolerant:", *(pct(s[f'problem_recovered_{t}']) for t in ('strict', 'central', 'tolerant')))
         print("            confirmed  strict/central/tolerant:", *(pct(s[f'problem_confirmed_{t}']) for t in ('strict', 'central', 'tolerant')))
@@ -67,11 +66,11 @@ def main():
         print("  critical  coverage", pct(s['critical_coverage']), " recovered as critical (high conf / any)",
               pct(s['critical_recovered_hc']), pct(s['critical_recovered_any']))
         print("            weighted coverage strict / tolerant", pct(s['critical_weighted_strict']), pct(s['critical_weighted_tolerant']))
-        p = permutation_test(st, cond, tau=a.tau)
+        p = permutation_test(st, cond, tau=DEFAULT_TAU)
         if p:
             print(f"            permutation baseline {pct(p['null_mean'])}  p = {p['p_value']:.4f}  ({p['segments']} segments)")
         for r in st.raters:
-            f1 = critical_f1(st, st.segments, cond, r, a.tau)
+            f1 = critical_f1(st, st.segments, cond, r, DEFAULT_TAU)
             sv = severity_agreement(st, st.segments, cond, r)
             k = "n/a" if sv['kappa'] is None else f"{sv['kappa']:.2f}"
             print(f"  rater {r}: critical labels P/R/F1 {f1['precision']:.2f}/{f1['recall']:.2f}/{f1['f1']:.2f}"

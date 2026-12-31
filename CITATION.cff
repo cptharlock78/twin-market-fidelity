@@ -3,7 +3,8 @@ message: "If you use this protocol or code, please cite it as below."
 title: "Cluster-level fidelity of human digital twins: evaluation protocol and code"
 authors:
   - name: "Aipermind Research"
-version: "1.0.0"
-date-released: "2026-12-29"
+version: "1.0.1"
+date-released: "2026-12-31"
+repository-code: "https://github.com/cptharlock78/twin-market-fidelity"
 license: ["MIT", "CC-BY-4.0"]
 keywords: ["digital twins", "synthetic respondents", "market research", "LLM evaluation", "world models"]

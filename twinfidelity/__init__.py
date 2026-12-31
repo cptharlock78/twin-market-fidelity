@@ -12,4 +12,4 @@ from .permutation import permutation_test
 __all__ = ["load_study", "score", "coverage", "reciprocal_coverage", "critical_metrics",
            "severity_agreement", "segment_summary", "study_summary", "rater_agreement",
            "select_for_arbitration", "apply_arbitration", "permutation_test"]
-__version__ = "1.0.0"
+__version__ = "1.0.1"

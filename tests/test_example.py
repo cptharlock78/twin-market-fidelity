@@ -19,6 +19,19 @@ def test_median():
     assert median_grade("coherent", "weak", "coherent") == "coherent"
 
 
+def test_arbitration_keeps_cluster():
+    """A rater who matched nothing takes the other's cluster when the median grade is a match."""
+    st = load_study(EX)
+    s, _, rep, code = next(k for k in sorted(st.matches_twin) if k[3] == "P1")
+    st.matches_twin[(s, "r1", rep, code)] = ("P1", "coherent")
+    st.matches_twin[(s, "r2", rep, code)] = ("-", "absent")
+    row = dict(segment=s, direction="twin", report=rep, code=code, arbiter_grade="identical", arbiter_cluster="P1")
+    for order in (("r1", "r2"), ("r2", "r1")):
+        apply_arbitration(st, *order, [row])
+        assert st.matches_twin[(s, "r1", rep, code)] == st.matches_twin[(s, "r2", rep, code)] == ("P1", "coherent")
+        st.matches_twin[(s, "r2", rep, code)] = ("-", "absent")
+
+
 def test_agreement_perfect():
     g = ["identical", "weak", "absent", "coherent"]
     m = rater_agreement(g, g)

@@ -106,7 +106,7 @@ def critical_metrics(st, segment, condition, rater, tau=DEFAULT_TAU):
 
 
 def critical_f1(st, segments, condition, rater, tau=DEFAULT_TAU):
-    """Precision, recall and F1 of the twins' critical-with-high-confidence labels, pooled over segments.
+    """Precision, recall and F1 of the critical-with-high-confidence labels in the twin reports, pooled over segments.
 
     Complements weighted coverage, which does not reward correct critical labels (PROTOCOL.md, 4.4).
     """

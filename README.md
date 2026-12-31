@@ -4,9 +4,11 @@ An open protocol and reference implementation for testing whether **digital twin
 
 Instead of comparing individual answers, the protocol compares the **clusters** of a market validation study run on real people with the clusters obtained from twin populations, in both directions:
 
-- **Recovered by twins** — do twins miss anything the real people said?
-- **Confirmed by real people** — do twins add anything that real people do not have?
-- **Critical problems** — do twins find the problems that matter, and do they inflate minor ones into critical?
+- **Recovered by twins** — is anything found with real people missing from the simulated market?
+- **Confirmed by real people** — does the simulated market contain anything that real people do not have?
+- **Critical problems** — are the problems that matter preserved, and are minor ones amplified into critical?
+
+Neither people nor twins are asked to list, mention or rate their problems. Problems and their severity are coded from the interviews, with the same method for both; twins make no judgment.
 
 It includes a blind two-rater procedure with arbitration, agreement statistics, an exact permutation baseline and robustness checks.
 
@@ -25,7 +27,7 @@ It includes a blind two-rater procedure with arbitration, agreement statistics, 
 Requires Python 3.10 or later; no third-party packages.
 
 ```bash
-git clone <this repository>
+git clone https://github.com/cptharlock78/twin-market-fidelity
 cd twin-market-fidelity
 python run_study.py example/data --arbitrate r1 r2     # results after arbitration
 python run_study.py example/data --select r1 r2        # list the judgments to send to the arbiter
@@ -42,6 +44,15 @@ The expected output of the first command is in [`example/expected_output.txt`](e
 4. `python run_study.py <folder> --select r1 r2`, send the selected cases to a blind arbiter, save its answers as `arbitration.csv`.
 5. `python run_study.py <folder> --arbitrate r1 r2` and report following the [checklist](protocol/REPORTING_CHECKLIST.md).
 
+## Terms used in the paper
+
+| In this repository | In the paper |
+| --- | --- |
+| severity (high / low) | intensity |
+| severity profile (severity, frequency, confidence) | severity |
+| condition `real` in the example | interview-grounded twins |
+| condition `synthetic` in the example | profile-based twins |
+
 ## The example data
 
 Everything in `example/` is invented to show the format and the pipeline. It is not taken from any real study, and its numbers have no empirical meaning.
@@ -52,4 +63,4 @@ Code: MIT ([LICENSE](LICENSE)). Protocol, kit, documentation and example data: C
 
 ## Citation
 
-See [CITATION.cff](CITATION.cff). The protocol is described in the paper *Market-level fidelity of human digital twins: a cluster-based evaluation* (Aipermind Research, in preparation).
+See [CITATION.cff](CITATION.cff). The protocol is used in the paper *A Hybrid World Model of Business–Market Collisions: How Can We Trust It?* (I. Cassarino, in preparation).

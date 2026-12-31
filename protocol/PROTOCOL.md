@@ -32,7 +32,7 @@ Each report groups its material into:
 - **Problem clusters**: what blocks them. Each carries a severity profile:
   - **Severity**: high when the problem blocks an important job, low otherwise.
   - **Frequency**: often or rarely, induced from the statements (evidence points) behind the cluster.
-  - **Confidence**: share of interviewees (or twins) in whom the problem appears. High from a threshold τ; this protocol uses τ = 0.55 and reports τ = 0.60 as a robustness check.
+  - **Confidence**: share of interviewees (or twins) in whom the problem appears. High from a threshold τ = 0.55, the same for every segment.
 
 Severity and frequency define four quadrants:
 
@@ -63,8 +63,8 @@ Rules:
 
 Each judgment is made in **two directions**:
 
-- **Recovered by twins** (reference → twins): for each reference cluster, the closest twin cluster and its grade. *Do twins miss anything?*
-- **Confirmed by real people** (twins → reference): for each twin cluster, the closest reference cluster and its grade. *Do twins add anything that does not exist?*
+- **Recovered by twins** (reference → twins): for each reference cluster, the closest twin cluster and its grade. *Is anything missing from the simulated market?*
+- **Confirmed by real people** (twins → reference): for each twin cluster, the closest reference cluster and its grade. *Does the simulated market contain anything that does not exist?*
 
 ## 3. Scores and thresholds
 
@@ -92,7 +92,7 @@ Mean score of the twin clusters against the reference. Its complement at the tol
 
 - **Coverage of critical problems**: central coverage restricted to the reference's critical problems with high confidence.
 - **Recovered as critical**: share of those problems matched (Identical or Coherent) by a twin problem that is itself critical with high confidence; in a tolerant version, critical at any confidence.
-- **Classification of the twins' critical problems** (critical, high confidence). Each is, among real people:
+- **Classification of the critical problems in the twin report** (critical, high confidence). Each is, among real people:
   1. critical with high confidence (correct);
   2. critical with low confidence;
   3. present but not critical;
@@ -112,7 +112,7 @@ C is the coverage of the reference's critical problems, N_ref their number, N_ex
 
 ### 4.5 Permutation baseline
 
-Within each segment, keep fixed the problems the twins found and how many they labelled critical; permute which ones carry the label, over all combinations. The statistic is the mean across segments of weighted coverage (strict), averaged over raters. The exact null distribution of the mean is obtained by convolving the per-segment distributions; the one-sided p-value is the probability of a mean at least as high as observed. A population at the baseline knows which problems exist but not which ones matter most.
+Within each segment, keep fixed the problems in the twin report and the number coded as critical; permute which ones carry the label, over all combinations. The statistic is the mean across segments of weighted coverage (strict), averaged over raters. The exact null distribution of the mean is obtained by convolving the per-segment distributions; the one-sided p-value is the probability of a mean at least as high as observed. At the baseline, a simulated market contains the right problems, but their severity is no better than a random assignment.
 
 ### 4.6 Critical labels: precision, recall, F1
 
@@ -142,16 +142,15 @@ A judgment goes to a third, blind arbiter (from another model family, or a human
 
 The arbiter sees both proposals in random order, without knowing which rater gave which, and gives its own grade and cluster.
 
-**Resolution:** the final grade is the median of the three grades on Identical > Coherent > Weak > Absent (Contrary counts as Absent). The cluster is the arbiter's when its grade is the median, otherwise the rater's own. Judgments not arbitrated differ by half a point at most and enter the estimates as the mean of the two raters.
+**Resolution:** the final grade is the median of the three grades on Identical > Coherent > Weak > Absent (Contrary counts as Absent). The cluster is the arbiter's when its grade is the median, otherwise the rater's own, or the other rater's if this rater matched none. Judgments not arbitrated differ by half a point at most and enter the estimates as the mean of the two raters.
 
 ### 5.4 Agreement
 
-Report agreement on the independent judgments, **before** arbitration, for each direction: same grade, same score (central), share of 1-against-0, same strict outcome, weighted κ (linear, on the three central levels) and Krippendorff's α (ordinal). α ≥ 0.667 supports tentative conclusions; α ≥ 0.8 indicates reliable data. Agreement after arbitration is inflated by construction and is not an independent measure.
+Report agreement on the independent judgments, **before** arbitration, for each direction: same grade, same score (central), share of 1-against-0, same strict outcome, weighted κ (linear, on the three central levels) and Krippendorff's α (ordinal). α ≥ 0.667 supports tentative conclusions; α ≥ 0.8 indicates reliable data. Agreement after arbitration is higher by construction and is not an independent measure.
 
 ## 6. Robustness checks
 
 - **Leave-one-segment-out** range of the main measures.
-- **Confidence threshold**: repeat with τ = 0.60 (or the platform's own label).
 - **Random subset**: if segments were added on a rule, report results on the randomly drawn subset as well.
 - **Mismatched-segment control**: pair each segment A at random with a segment B of a **different sector**, and grade, with the same method, the reference clusters of B against (a) the twin reports of A and (b) the reference report of A. Coverage from the wrong segment shows how much of the main result comes from generic content; the reference-to-reference coverage shows how much markets overlap anyway. In the code, a pair is handled as a pseudo-segment whose reference is B's and whose reports are A's.
 

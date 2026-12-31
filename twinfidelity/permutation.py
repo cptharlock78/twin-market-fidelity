@@ -1,6 +1,6 @@
 """Exact permutation baseline for weighted coverage of critical problems.
 
-Within each segment, the problems a twin population found and the number it labelled critical are
+Within each segment, the problems in the twin report and the number coded as critical are
 kept fixed; which problems carry the critical label is permuted over all combinations. The statistic is
 the mean across segments of weighted coverage (strict), averaged over raters. The null distribution of
 the mean is obtained exactly by convolving the per-segment distributions.

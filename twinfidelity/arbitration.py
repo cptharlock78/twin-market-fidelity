@@ -49,7 +49,7 @@ def apply_arbitration(st, rater_1, rater_2, arbitration_rows):
     """arbitration_rows: dicts with segment, direction, report, code, arbiter_grade, arbiter_cluster.
 
     Both raters receive the median grade; the cluster is the arbiter's when its grade is the median,
-    otherwise the rater's own. Returns the study with resolved matches (in place).
+    otherwise the rater's own, or the other rater's if this rater matched none. Returns the study with resolved matches (in place).
     """
     for r in arbitration_rows:
         s, d, rep, code = r["segment"], r["direction"], r["report"], r["code"]
@@ -58,8 +58,8 @@ def apply_arbitration(st, rater_1, rater_2, arbitration_rows):
         table = st.matches_ref if d == "ref" else st.matches_twin
         g1, g2 = table[key(rater_1)][1], table[key(rater_2)][1]
         med = median_grade(g1, g2, ga)
-        for rater in (rater_1, rater_2):
-            own = table[key(rater)][0]
-            cl = ca if ORDER[ga] == ORDER[med] else own
+        c1, c2 = table[key(rater_1)][0], table[key(rater_2)][0]
+        for rater, own, other in ((rater_1, c1, c2), (rater_2, c2, c1)):
+            cl = ca if ORDER[ga] == ORDER[med] else (own if own != "-" else other)
             table[key(rater)] = ("-" if med == "absent" else cl, med)
     return st

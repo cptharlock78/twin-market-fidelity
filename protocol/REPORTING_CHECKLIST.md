@@ -5,10 +5,10 @@ Use this list when publishing results obtained with the protocol.
 ## Design
 - [ ] Number of segments, type (B2B, B2C) and year of each study
 - [ ] How segments were selected; any rule based on reference reports stated in full
-- [ ] Number of people, Real twins and Synthetic (or other condition) twins per segment
+- [ ] Number of people, interview-grounded twins and profile-based twins (or other conditions) per segment
 - [ ] How twins were built and interviewed in each condition; whether the twin interview differs from the original
 - [ ] Number of job and problem clusters per population
-- [ ] Confidence threshold τ for "high confidence" and the robustness threshold
+- [ ] Confidence threshold for "high confidence" (τ = 0.55, the same in every segment)
 
 ## Raters
 - [ ] Who the raters and the arbiter were (model family or human), and who was blind to condition
@@ -24,7 +24,7 @@ Use this list when publishing results obtained with the protocol.
 - [ ] Weighted coverage (strict and tolerant) with the permutation baseline and p-value
 - [ ] Precision, recall and F1 of critical labels
 - [ ] Severity agreement: 2 × 2 tables and κ, direction of shifts
-- [ ] Robustness: threshold, random subset, mismatched-segment control
+- [ ] Robustness: leave-one-segment-out, random subset, mismatched-segment control
 
 ## Limitations to state
 - [ ] Few clusters per segment; few critical problems
